@@ -1,0 +1,6 @@
+{
+  "name": "Dadu Dadi Run",
+  "description": "A colorful 3D endless runner mobile game where Dadu sprints down a three-lane city road collecting coins and money bags while Dadi chases him from behind.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

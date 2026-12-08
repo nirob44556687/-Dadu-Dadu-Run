@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e3a8a" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="185" fill="url(#coin)" stroke="#78350f" stroke-width="16" />
+  <circle cx="256" cy="256" r="142" fill="#facc15" stroke="#b45309" stroke-width="8" />
+  <path d="M168 182 L152 128 L208 158 L256 106 L304 158 L360 128 L344 182 Z" fill="#fef08a" stroke="#78350f" stroke-width="10" stroke-linejoin="round" />
+  <text x="256" y="318" text-anchor="middle" fill="#78350f" font-family="Trebuchet MS, Arial Black, sans-serif" font-size="140" font-weight="900">$</text>
+  <rect x="96" y="346" width="320" height="72" rx="18" fill="#dc2626" stroke="#fef08a" stroke-width="8" />
+  <text x="256" y="395" text-anchor="middle" fill="#fef08a" font-family="Trebuchet MS, Arial Black, sans-serif" font-size="38" font-weight="900">DADU DADI</text>
+</svg>

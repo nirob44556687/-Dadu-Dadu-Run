@@ -1,0 +1,12 @@
+{
+  "appId": "com.dadudadirun.game",
+  "appName": "Dadu Dadi Run",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false,
+    "backgroundColor": "#091122"
+  }
+}
